@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Portfolio Book Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>3D Portfolio Book Animation</h1>
+    <p>Turn the pages to explore the portfolio</p>
+  </header>
+
+  <main class="stage">
+    <div class="book" id="book" aria-label="Interactive portfolio book">
+      <div class="book-spine"></div>
+
+      <section class="sheet" data-sheet="0">
+        <article class="page front cover-page">
+          <div class="glass"></div>
+          <div class="content">
+            <div class="profile">N</div>
+            <div class="title">Nilesh</div>
+            <div class="role">Creative Frontend Developer</div>
+            <p class="desc">Luxury 3D draggable portfolio book with immersive page flip interaction and futuristic UI.</p>
+            <span class="page-hint">OPEN PORTFOLIO →</span>
+          </div>
+        </article>
+        <article class="page back">
+          <div class="page-inner">
+            <span class="eyebrow">01 — INTRODUCTION</span>
+            <h2>About Me</h2>
+            <p>I’m a creative frontend developer who enjoys building elegant digital experiences, interactive interfaces and thoughtful web products.</p>
+            <p>I combine clean code, visual storytelling and motion to turn ideas into memorable experiences.</p>
+            <span class="folio">01</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="sheet" data-sheet="1">
+        <article class="page front">
+          <div class="page-inner">
+            <span class="eyebrow">02 — WHAT I DO</span>
+            <h2>Skills</h2>
+            <p class="muted">Tools and technologies I use to bring ideas to life.</p>
+            <div class="skill-list">
+              <span>HTML &amp; CSS</span><span>JavaScript</span><span>React</span>
+              <span>Responsive UI</span><span>Animation</span><span>Figma</span>
+            </div>
+            <span class="folio">02</span>
+          </div>
+        </article>
+        <article class="page back">
+          <div class="page-inner">
+            <span class="eyebrow">03 — MY JOURNEY</span>
+            <h2>Experience</h2>
+            <div class="timeline">
+              <div><b>Frontend Developer</b><small>Building modern web interfaces</small></div>
+              <div><b>UI Developer</b><small>Creating responsive user experiences</small></div>
+              <div><b>Creative Coder</b><small>Exploring interaction and motion</small></div>
+            </div>
+            <span class="folio">03</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="sheet" data-sheet="2">
+        <article class="page front">
+          <div class="page-inner">
+            <span class="eyebrow">04 — SELECTED WORK</span>
+            <h2>Projects</h2>
+            <div class="project-list">
+              <a href="#projects">3D Portfolio Website <span>↗</span></a>
+              <a href="#projects">Luxury Landing Page <span>↗</span></a>
+              <a href="#projects">Interactive Gallery <span>↗</span></a>
+            </div>
+            <span class="folio">04</span>
+          </div>
+        </article>
+        <article class="page back">
+          <div class="page-inner">
+            <span class="eyebrow">05 — MILESTONES</span>
+            <h2>Achievements</h2>
+            <p>Recognized for crafting polished interfaces and delivering engaging digital experiences.</p>
+            <div class="achievement"><strong>01</strong><span>Design-focused development</span></div>
+            <div class="achievement"><strong>02</strong><span>Interactive web experiences</span></div>
+            <div class="achievement"><strong>03</strong><span>Continuous learning</span></div>
+            <span class="folio">05</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="sheet" data-sheet="3">
+        <article class="page front">
+          <div class="page-inner">
+            <span class="eyebrow">06 — LET’S CONNECT</span>
+            <h2>Contact</h2>
+            <p>Have an idea or a project in mind? Let’s create something meaningful together.</p>
+            <a class="contact-button" href="mailto:hello@example.com">Say Hello <span>↗</span></a>
+            <span class="folio">06</span>
+          </div>
+        </article>
+        <article class="page back final-page">
+          <div class="page-inner">
+            <div class="final-mark">N</div>
+            <h2>Thank You</h2>
+            <p>Thank you for taking the time to explore my portfolio. I hope to connect with you soon.</p>
+            <span class="folio">07</span>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <nav class="controls" aria-label="Book navigation">
+    <button id="prevBtn" type="button" disabled>← Previous</button>
+    <span id="pageStatus">Cover · 1 / 8</span>
+    <button id="nextBtn" type="button">Next →</button>
+  </nav>
+  <p class="tip">Use the buttons, arrow keys, or click the page corners to turn pages.</p>
+  <script src="script.js"></script>
+</body>
+</html>
